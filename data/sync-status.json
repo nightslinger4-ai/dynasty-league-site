@@ -2,14 +2,14 @@
   "schema_version": 1,
   "mode": "live",
   "last_status": "ok",
-  "last_attempt_utc": "2026-12-06T00:55:28.000460+00:00",
-  "last_success_utc": "2026-12-06T00:55:28.000460+00:00",
-  "last_export_utc": "2026-12-06T00:55:28.000460+00:00",
-  "dataset_captured_at_utc": "2026-12-06T00:55:24.147305+00:00",
+  "last_attempt_utc": "2026-12-06T02:10:51.978485+00:00",
+  "last_success_utc": "2026-12-06T02:10:51.978485+00:00",
+  "last_export_utc": "2026-12-06T02:10:51.978485+00:00",
+  "dataset_captured_at_utc": "2026-12-06T02:10:47.474742+00:00",
   "consecutive_failures": 0,
   "last_error": null,
   "active_cadence_minutes": 28,
   "off_hours_cadence_minutes": 175,
-  "rating_snapshots_count": 51,
-  "playoff_history_count": 51
+  "rating_snapshots_count": 52,
+  "playoff_history_count": 52
 }
