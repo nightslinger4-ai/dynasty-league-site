@@ -484,7 +484,7 @@
   "schema_version": 2,
   "league_id": 990410354,
   "season": 2027,
-  "captured_at_utc": "2026-12-27T23:26:34.622720+00:00",
+  "captured_at_utc": "2026-12-27T23:59:21.851697+00:00",
   "model_version": "TSR 2.0 / Power 2.0 / Playoff 0.1",
   "start_espn_week": 5,
   "current_week": 6,
@@ -504,13 +504,13 @@
         0
       ],
       "live_record": [
-        12,
-        0,
+        11,
+        1,
         0
       ],
       "all_play": [
-        47,
-        7,
+        46,
+        8,
         0
       ],
       "all_play_completed": [
@@ -518,16 +518,16 @@
         4,
         0
       ],
-      "total_fp": 9757.0,
-      "week_fp": 1258.0,
+      "total_fp": 9762.0,
+      "week_fp": 1263.0,
       "observed_net_fp_per_completed_week": 308.99999999999994,
-      "tsr": 53.95,
+      "tsr": 54.01,
       "roster_talent_rating": 56.65,
       "healthy_rating": 55.47,
-      "full_absence_rating": 52.43,
+      "full_absence_rating": 52.54,
       "talent_component": 3.34,
       "player_form_component": -0.39,
-      "availability_component": -1.52,
+      "availability_component": -1.47,
       "history_component": 2.81,
       "momentum_component": -0.28,
       "healthy_roster_fp": 2147.85,
@@ -536,15 +536,15 @@
       "history_relative": 0.0894,
       "momentum_relative": -0.081,
       "out_players": 5,
-      "net_rating": 3.95,
-      "team_rating": 3.95,
-      "power": 55.7,
+      "net_rating": 4.01,
+      "team_rating": 4.01,
+      "power": 55.76,
       "legacy_power": 58.223,
-      "current_roster_rating": 49.8,
+      "current_roster_rating": 50.02,
       "healthy_team_rating": 5.47,
-      "full_absence_team_rating": 2.43,
+      "full_absence_team_rating": 2.54,
       "roster_talent_team_rating": 6.65,
-      "playoff_probability": 0.9695
+      "playoff_probability": 0.9669
     },
     {
       "team_id": 4,
@@ -566,8 +566,8 @@
         0
       ],
       "all_play": [
-        38,
-        16,
+        37,
+        17,
         0
       ],
       "all_play_completed": [
@@ -575,16 +575,16 @@
         15,
         0
       ],
-      "total_fp": 8627.0,
-      "week_fp": 1360.0,
+      "total_fp": 8625.0,
+      "week_fp": 1358.0,
       "observed_net_fp_per_completed_week": 62.59999999999995,
-      "tsr": 55.06,
+      "tsr": 55.11,
       "roster_talent_rating": 44.79,
       "healthy_rating": 52.25,
-      "full_absence_rating": 57.84,
+      "full_absence_rating": 57.95,
       "talent_component": -2.61,
       "player_form_component": 0.83,
-      "availability_component": 2.82,
+      "availability_component": 2.87,
       "history_component": 3.65,
       "momentum_component": 0.38,
       "healthy_roster_fp": 1813.95,
@@ -593,15 +593,15 @@
       "history_relative": 0.1162,
       "momentum_relative": 0.1079,
       "out_players": 1,
-      "net_rating": 5.06,
-      "team_rating": 5.06,
-      "power": 60.93,
+      "net_rating": 5.11,
+      "team_rating": 5.11,
+      "power": 61.0,
       "legacy_power": 62.329,
-      "current_roster_rating": 57.68,
+      "current_roster_rating": 57.89,
       "healthy_team_rating": 2.25,
-      "full_absence_team_rating": 7.84,
+      "full_absence_team_rating": 7.95,
       "roster_talent_team_rating": -5.21,
-      "playoff_probability": 0.9281
+      "playoff_probability": 0.9271
     },
     {
       "team_id": 9,
@@ -623,8 +623,8 @@
         0
       ],
       "all_play": [
-        39,
-        15,
+        40,
+        14,
         0
       ],
       "all_play_completed": [
@@ -632,16 +632,16 @@
         13,
         0
       ],
-      "total_fp": 9159.0,
-      "week_fp": 1341.0,
+      "total_fp": 9202.0,
+      "week_fp": 1384.0,
       "observed_net_fp_per_completed_week": 172.79999999999995,
-      "tsr": 56.98,
+      "tsr": 57.03,
       "roster_talent_rating": 56.43,
       "healthy_rating": 56.34,
-      "full_absence_rating": 57.61,
+      "full_absence_rating": 57.72,
       "talent_component": 3.21,
       "player_form_component": 0.91,
-      "availability_component": 0.65,
+      "availability_component": 0.7,
       "history_component": 2.44,
       "momentum_component": -0.23,
       "healthy_roster_fp": 2141.64,
@@ -650,15 +650,15 @@
       "history_relative": 0.0779,
       "momentum_relative": -0.0652,
       "out_players": 5,
-      "net_rating": 6.98,
-      "team_rating": 6.98,
-      "power": 58.05,
+      "net_rating": 7.03,
+      "team_rating": 7.03,
+      "power": 58.11,
       "legacy_power": 56.906,
-      "current_roster_rating": 60.72,
+      "current_roster_rating": 60.93,
       "healthy_team_rating": 6.34,
-      "full_absence_team_rating": 7.61,
+      "full_absence_team_rating": 7.72,
       "roster_talent_team_rating": 6.43,
-      "playoff_probability": 0.9364
+      "playoff_probability": 0.9389
     },
     {
       "team_id": 2,
@@ -689,33 +689,33 @@
         26,
         0
       ],
-      "total_fp": 7449.0,
-      "week_fp": 949.0,
+      "total_fp": 7463.0,
+      "week_fp": 963.0,
       "observed_net_fp_per_completed_week": -90.80000000000004,
-      "tsr": 43.9,
+      "tsr": 43.42,
       "roster_talent_rating": 50.17,
       "healthy_rating": 45.87,
-      "full_absence_rating": 41.95,
+      "full_absence_rating": 41.01,
       "talent_component": 0.08,
       "player_form_component": -0.61,
-      "availability_component": -1.98,
+      "availability_component": -2.46,
       "history_component": -3.12,
       "momentum_component": -0.47,
       "healthy_roster_fp": 1965.13,
       "player_form_fp": -31.02,
-      "full_absence_loss_fp": 557.89,
+      "full_absence_loss_fp": 618.39,
       "history_relative": -0.0996,
       "momentum_relative": -0.1345,
-      "out_players": 8,
-      "net_rating": -6.1,
-      "team_rating": -6.1,
-      "power": 41.43,
+      "out_players": 9,
+      "net_rating": -6.58,
+      "team_rating": -6.58,
+      "power": 40.87,
       "legacy_power": 41.589,
-      "current_roster_rating": 41.07,
+      "current_roster_rating": 39.21,
       "healthy_team_rating": -4.13,
-      "full_absence_team_rating": -8.05,
+      "full_absence_team_rating": -8.99,
       "roster_talent_team_rating": 0.17,
-      "playoff_probability": 0.3674
+      "playoff_probability": 0.3474
     },
     {
       "team_id": 5,
@@ -732,13 +732,13 @@
         0
       ],
       "live_record": [
-        7,
-        5,
+        8,
+        4,
         0
       ],
       "all_play": [
-        36,
-        18,
+        37,
+        17,
         0
       ],
       "all_play_completed": [
@@ -746,16 +746,16 @@
         14,
         0
       ],
-      "total_fp": 8912.0,
-      "week_fp": 1230.0,
+      "total_fp": 8992.0,
+      "week_fp": 1310.0,
       "observed_net_fp_per_completed_week": 145.59999999999997,
-      "tsr": 57.45,
+      "tsr": 57.5,
       "roster_talent_rating": 55.25,
       "healthy_rating": 55.32,
-      "full_absence_rating": 59.55,
+      "full_absence_rating": 59.66,
       "talent_component": 2.62,
       "player_form_component": -0.74,
-      "availability_component": 2.15,
+      "availability_component": 2.21,
       "history_component": 3.35,
       "momentum_component": 0.07,
       "healthy_roster_fp": 2108.13,
@@ -764,15 +764,15 @@
       "history_relative": 0.1073,
       "momentum_relative": 0.0196,
       "out_players": 2,
-      "net_rating": 7.45,
-      "team_rating": 7.45,
-      "power": 60.64,
+      "net_rating": 7.5,
+      "team_rating": 7.5,
+      "power": 60.7,
       "legacy_power": 59.98,
-      "current_roster_rating": 62.19,
+      "current_roster_rating": 62.4,
       "healthy_team_rating": 5.32,
-      "full_absence_team_rating": 9.55,
+      "full_absence_team_rating": 9.66,
       "roster_talent_team_rating": 5.25,
-      "playoff_probability": 0.9252
+      "playoff_probability": 0.9355
     },
     {
       "team_id": 3,
@@ -803,16 +803,16 @@
         27,
         0
       ],
-      "total_fp": 7820.0,
-      "week_fp": 1209.0,
+      "total_fp": 7842.0,
+      "week_fp": 1231.0,
       "observed_net_fp_per_completed_week": -68.60000000000005,
-      "tsr": 47.1,
+      "tsr": 47.15,
       "roster_talent_rating": 41.44,
       "healthy_rating": 45.92,
-      "full_absence_rating": 48.28,
+      "full_absence_rating": 48.39,
       "talent_component": -4.32,
       "player_form_component": 0.88,
-      "availability_component": 1.18,
+      "availability_component": 1.24,
       "history_component": -1.0,
       "momentum_component": 0.35,
       "healthy_roster_fp": 1718.2,
@@ -821,15 +821,15 @@
       "history_relative": -0.0316,
       "momentum_relative": 0.1013,
       "out_players": 2,
-      "net_rating": -2.9,
-      "team_rating": -2.9,
-      "power": 52.83,
+      "net_rating": -2.85,
+      "team_rating": -2.85,
+      "power": 52.9,
       "legacy_power": 54.968,
-      "current_roster_rating": 47.85,
+      "current_roster_rating": 48.06,
       "healthy_team_rating": -4.08,
-      "full_absence_team_rating": -1.72,
+      "full_absence_team_rating": -1.61,
       "roster_talent_team_rating": -8.56,
-      "playoff_probability": 0.5513
+      "playoff_probability": 0.5524
     },
     {
       "team_id": 1,
@@ -860,16 +860,16 @@
         24,
         0
       ],
-      "total_fp": 7896.0,
-      "week_fp": 1048.0,
+      "total_fp": 7912.0,
+      "week_fp": 1064.0,
       "observed_net_fp_per_completed_week": -21.200000000000045,
-      "tsr": 45.26,
+      "tsr": 45.31,
       "roster_talent_rating": 46.45,
       "healthy_rating": 46.08,
-      "full_absence_rating": 44.44,
+      "full_absence_rating": 44.55,
       "talent_component": -1.77,
       "player_form_component": 0.1,
-      "availability_component": -0.83,
+      "availability_component": -0.77,
       "history_component": -2.12,
       "momentum_component": -0.11,
       "healthy_roster_fp": 1860.74,
@@ -878,15 +878,15 @@
       "history_relative": -0.0676,
       "momentum_relative": -0.0324,
       "out_players": 5,
-      "net_rating": -4.74,
-      "team_rating": -4.74,
-      "power": 44.6,
+      "net_rating": -4.69,
+      "team_rating": -4.69,
+      "power": 44.66,
       "legacy_power": 45.129,
-      "current_roster_rating": 43.36,
+      "current_roster_rating": 43.58,
       "healthy_team_rating": -3.92,
-      "full_absence_team_rating": -5.56,
+      "full_absence_team_rating": -5.45,
       "roster_talent_team_rating": -3.55,
-      "playoff_probability": 0.3742
+      "playoff_probability": 0.3754
     },
     {
       "team_id": 8,
@@ -917,16 +917,16 @@
         36,
         0
       ],
-      "total_fp": 7363.0,
-      "week_fp": 1398.0,
+      "total_fp": 7423.0,
+      "week_fp": 1458.0,
       "observed_net_fp_per_completed_week": -197.80000000000004,
-      "tsr": 50.12,
+      "tsr": 50.17,
       "roster_talent_rating": 45.12,
       "healthy_rating": 49.68,
-      "full_absence_rating": 50.55,
+      "full_absence_rating": 50.66,
       "talent_component": -2.45,
       "player_form_component": 0.75,
-      "availability_component": 0.44,
+      "availability_component": 0.49,
       "history_component": 0.86,
       "momentum_component": 0.52,
       "healthy_roster_fp": 1823.3,
@@ -935,15 +935,15 @@
       "history_relative": 0.0272,
       "momentum_relative": 0.1491,
       "out_players": 5,
-      "net_rating": 0.12,
-      "team_rating": 0.12,
-      "power": 57.05,
+      "net_rating": 0.17,
+      "team_rating": 0.17,
+      "power": 57.11,
       "legacy_power": 60.771,
-      "current_roster_rating": 48.35,
+      "current_roster_rating": 48.57,
       "healthy_team_rating": -0.32,
-      "full_absence_team_rating": 0.55,
+      "full_absence_team_rating": 0.66,
       "roster_talent_team_rating": -4.88,
-      "playoff_probability": 0.5451
+      "playoff_probability": 0.5503
     },
     {
       "team_id": 10,
@@ -974,16 +974,16 @@
         33,
         0
       ],
-      "total_fp": 6887.0,
-      "week_fp": 726.0,
+      "total_fp": 6932.0,
+      "week_fp": 771.0,
       "observed_net_fp_per_completed_week": -158.60000000000005,
-      "tsr": 41.61,
+      "tsr": 41.67,
       "roster_talent_rating": 57.5,
       "healthy_rating": 45.08,
-      "full_absence_rating": 38.23,
-      "talent_component": 3.74,
+      "full_absence_rating": 38.33,
+      "talent_component": 3.75,
       "player_form_component": -2.03,
-      "availability_component": -3.5,
+      "availability_component": -3.44,
       "history_component": -6.05,
       "momentum_component": -0.55,
       "healthy_roster_fp": 2172.19,
@@ -992,15 +992,15 @@
       "history_relative": -0.1939,
       "momentum_relative": -0.1582,
       "out_players": 7,
-      "net_rating": -8.39,
-      "team_rating": -8.39,
-      "power": 36.11,
+      "net_rating": -8.33,
+      "team_rating": -8.33,
+      "power": 36.17,
       "legacy_power": 34.655,
-      "current_roster_rating": 39.49,
+      "current_roster_rating": 39.7,
       "healthy_team_rating": -4.92,
-      "full_absence_team_rating": -11.77,
+      "full_absence_team_rating": -11.67,
       "roster_talent_team_rating": 7.5,
-      "playoff_probability": 0.1008
+      "playoff_probability": 0.1031
     },
     {
       "team_id": 6,
@@ -1031,16 +1031,16 @@
         33,
         0
       ],
-      "total_fp": 7328.0,
-      "week_fp": 1139.0,
+      "total_fp": 7343.0,
+      "week_fp": 1154.0,
       "observed_net_fp_per_completed_week": -153.00000000000006,
-      "tsr": 48.57,
+      "tsr": 48.62,
       "roster_talent_rating": 46.18,
       "healthy_rating": 47.96,
-      "full_absence_rating": 49.18,
+      "full_absence_rating": 49.29,
       "talent_component": -1.91,
       "player_form_component": 0.34,
-      "availability_component": 0.61,
+      "availability_component": 0.66,
       "history_component": -0.79,
       "momentum_component": 0.33,
       "healthy_roster_fp": 1853.18,
@@ -1049,15 +1049,15 @@
       "history_relative": -0.0252,
       "momentum_relative": 0.0935,
       "out_players": 5,
-      "net_rating": -1.43,
-      "team_rating": -1.43,
-      "power": 50.69,
+      "net_rating": -1.38,
+      "team_rating": -1.38,
+      "power": 50.75,
       "legacy_power": 51.284,
-      "current_roster_rating": 49.29,
+      "current_roster_rating": 49.51,
       "healthy_team_rating": -2.04,
-      "full_absence_team_rating": -0.82,
+      "full_absence_team_rating": -0.71,
       "roster_talent_team_rating": -3.82,
-      "playoff_probability": 0.302
+      "playoff_probability": 0.303
     }
   ],
   "daily_scores": [
@@ -1931,16 +1931,16 @@
       "status": "live",
       "nba_games": 12,
       "scores": {
-        "1": 18.0,
-        "2": 54.0,
-        "3": 67.0,
-        "4": 68.0,
-        "5": 45.0,
-        "6": 30.0,
-        "7": 83.0,
-        "8": 67.0,
-        "9": 54.0,
-        "10": 37.0
+        "1": 34.0,
+        "2": 68.0,
+        "3": 89.0,
+        "4": 66.0,
+        "5": 125.0,
+        "6": 45.0,
+        "7": 88.0,
+        "8": 127.0,
+        "9": 97.0,
+        "10": 82.0
       }
     }
   ],
@@ -2949,10 +2949,10 @@
       "week": 6,
       "espn_week": 10,
       "team_id": 1,
-      "fp": 1048.0,
+      "fp": 1064.0,
       "opponent_id": 9,
-      "opponent_fp": 1341.0,
-      "median": 1219.5,
+      "opponent_fp": 1384.0,
+      "median": 1247.0,
       "all_play": [
         2,
         7,
@@ -2969,10 +2969,10 @@
       "week": 6,
       "espn_week": 10,
       "team_id": 2,
-      "fp": 949.0,
+      "fp": 963.0,
       "opponent_id": 3,
-      "opponent_fp": 1209.0,
-      "median": 1219.5,
+      "opponent_fp": 1231.0,
+      "median": 1247.0,
       "all_play": [
         1,
         8,
@@ -2989,10 +2989,10 @@
       "week": 6,
       "espn_week": 10,
       "team_id": 3,
-      "fp": 1209.0,
+      "fp": 1231.0,
       "opponent_id": 2,
-      "opponent_fp": 949.0,
-      "median": 1219.5,
+      "opponent_fp": 963.0,
+      "median": 1247.0,
       "all_play": [
         4,
         5,
@@ -3009,13 +3009,13 @@
       "week": 6,
       "espn_week": 10,
       "team_id": 4,
-      "fp": 1360.0,
+      "fp": 1358.0,
       "opponent_id": 6,
-      "opponent_fp": 1139.0,
-      "median": 1219.5,
+      "opponent_fp": 1154.0,
+      "median": 1247.0,
       "all_play": [
-        8,
-        1,
+        7,
+        2,
         0
       ],
       "record": [
@@ -3029,18 +3029,18 @@
       "week": 6,
       "espn_week": 10,
       "team_id": 5,
-      "fp": 1230.0,
+      "fp": 1310.0,
       "opponent_id": 7,
-      "opponent_fp": 1258.0,
-      "median": 1219.5,
+      "opponent_fp": 1263.0,
+      "median": 1247.0,
       "all_play": [
-        5,
-        4,
+        6,
+        3,
         0
       ],
       "record": [
-        1,
-        1,
+        2,
+        0,
         0
       ],
       "provisional": true
@@ -3049,10 +3049,10 @@
       "week": 6,
       "espn_week": 10,
       "team_id": 6,
-      "fp": 1139.0,
+      "fp": 1154.0,
       "opponent_id": 4,
-      "opponent_fp": 1360.0,
-      "median": 1219.5,
+      "opponent_fp": 1358.0,
+      "median": 1247.0,
       "all_play": [
         3,
         6,
@@ -3069,18 +3069,18 @@
       "week": 6,
       "espn_week": 10,
       "team_id": 7,
-      "fp": 1258.0,
+      "fp": 1263.0,
       "opponent_id": 5,
-      "opponent_fp": 1230.0,
-      "median": 1219.5,
+      "opponent_fp": 1310.0,
+      "median": 1247.0,
       "all_play": [
-        6,
-        3,
+        5,
+        4,
         0
       ],
       "record": [
-        2,
-        0,
+        1,
+        1,
         0
       ],
       "provisional": true
@@ -3089,10 +3089,10 @@
       "week": 6,
       "espn_week": 10,
       "team_id": 8,
-      "fp": 1398.0,
+      "fp": 1458.0,
       "opponent_id": 10,
-      "opponent_fp": 726.0,
-      "median": 1219.5,
+      "opponent_fp": 771.0,
+      "median": 1247.0,
       "all_play": [
         9,
         0,
@@ -3109,13 +3109,13 @@
       "week": 6,
       "espn_week": 10,
       "team_id": 9,
-      "fp": 1341.0,
+      "fp": 1384.0,
       "opponent_id": 1,
-      "opponent_fp": 1048.0,
-      "median": 1219.5,
+      "opponent_fp": 1064.0,
+      "median": 1247.0,
       "all_play": [
-        7,
-        2,
+        8,
+        1,
         0
       ],
       "record": [
@@ -3129,10 +3129,10 @@
       "week": 6,
       "espn_week": 10,
       "team_id": 10,
-      "fp": 726.0,
+      "fp": 771.0,
       "opponent_id": 8,
-      "opponent_fp": 1398.0,
-      "median": 1219.5,
+      "opponent_fp": 1458.0,
+      "median": 1247.0,
       "all_play": [
         0,
         9,
@@ -44729,6 +44729,158 @@
           "momentum_component": -0.55
         }
       ]
+    },
+    {
+      "captured_at_utc": "2026-12-27T23:59:21.851697+00:00",
+      "scoring_period": 69,
+      "last_processed_period": 68,
+      "as_of_date": "2026-12-26",
+      "week": 6,
+      "provenance": "recorded",
+      "source": "live_snapshot",
+      "model_version": "TSR 2.0 / Power 2.0",
+      "ratings": [
+        {
+          "team_id": 5,
+          "tsr": 57.5,
+          "net_rating": 7.5,
+          "team_rating": 7.5,
+          "power": 60.7,
+          "legacy_power": 59.98,
+          "current_roster_rating": 62.4,
+          "talent_component": 2.62,
+          "player_form_component": -0.74,
+          "availability_component": 2.21,
+          "history_component": 3.35,
+          "momentum_component": 0.07
+        },
+        {
+          "team_id": 9,
+          "tsr": 57.03,
+          "net_rating": 7.03,
+          "team_rating": 7.03,
+          "power": 58.11,
+          "legacy_power": 56.906,
+          "current_roster_rating": 60.93,
+          "talent_component": 3.21,
+          "player_form_component": 0.91,
+          "availability_component": 0.7,
+          "history_component": 2.44,
+          "momentum_component": -0.23
+        },
+        {
+          "team_id": 4,
+          "tsr": 55.11,
+          "net_rating": 5.11,
+          "team_rating": 5.11,
+          "power": 61.0,
+          "legacy_power": 62.329,
+          "current_roster_rating": 57.89,
+          "talent_component": -2.61,
+          "player_form_component": 0.83,
+          "availability_component": 2.87,
+          "history_component": 3.65,
+          "momentum_component": 0.38
+        },
+        {
+          "team_id": 7,
+          "tsr": 54.01,
+          "net_rating": 4.01,
+          "team_rating": 4.01,
+          "power": 55.76,
+          "legacy_power": 58.223,
+          "current_roster_rating": 50.02,
+          "talent_component": 3.34,
+          "player_form_component": -0.39,
+          "availability_component": -1.47,
+          "history_component": 2.81,
+          "momentum_component": -0.28
+        },
+        {
+          "team_id": 8,
+          "tsr": 50.17,
+          "net_rating": 0.17,
+          "team_rating": 0.17,
+          "power": 57.11,
+          "legacy_power": 60.771,
+          "current_roster_rating": 48.57,
+          "talent_component": -2.45,
+          "player_form_component": 0.75,
+          "availability_component": 0.49,
+          "history_component": 0.86,
+          "momentum_component": 0.52
+        },
+        {
+          "team_id": 6,
+          "tsr": 48.62,
+          "net_rating": -1.38,
+          "team_rating": -1.38,
+          "power": 50.75,
+          "legacy_power": 51.284,
+          "current_roster_rating": 49.51,
+          "talent_component": -1.91,
+          "player_form_component": 0.34,
+          "availability_component": 0.66,
+          "history_component": -0.79,
+          "momentum_component": 0.33
+        },
+        {
+          "team_id": 3,
+          "tsr": 47.15,
+          "net_rating": -2.85,
+          "team_rating": -2.85,
+          "power": 52.9,
+          "legacy_power": 54.968,
+          "current_roster_rating": 48.06,
+          "talent_component": -4.32,
+          "player_form_component": 0.88,
+          "availability_component": 1.24,
+          "history_component": -1.0,
+          "momentum_component": 0.35
+        },
+        {
+          "team_id": 1,
+          "tsr": 45.31,
+          "net_rating": -4.69,
+          "team_rating": -4.69,
+          "power": 44.66,
+          "legacy_power": 45.129,
+          "current_roster_rating": 43.58,
+          "talent_component": -1.77,
+          "player_form_component": 0.1,
+          "availability_component": -0.77,
+          "history_component": -2.12,
+          "momentum_component": -0.11
+        },
+        {
+          "team_id": 2,
+          "tsr": 43.42,
+          "net_rating": -6.58,
+          "team_rating": -6.58,
+          "power": 40.87,
+          "legacy_power": 41.589,
+          "current_roster_rating": 39.21,
+          "talent_component": 0.08,
+          "player_form_component": -0.61,
+          "availability_component": -2.46,
+          "history_component": -3.12,
+          "momentum_component": -0.47
+        },
+        {
+          "team_id": 10,
+          "tsr": 41.67,
+          "net_rating": -8.33,
+          "team_rating": -8.33,
+          "power": 36.17,
+          "legacy_power": 34.655,
+          "current_roster_rating": 39.7,
+          "talent_component": 3.75,
+          "player_form_component": -2.03,
+          "availability_component": -3.44,
+          "history_component": -6.05,
+          "momentum_component": -0.55
+        }
+      ]
     }
   ],
   "legacy_power_history": [
@@ -46766,7 +46918,7 @@
         12,
         13
       ],
-      "season_fppg": 21.36
+      "season_fppg": 22.09
     },
     {
       "team_id": 1,
@@ -46810,7 +46962,7 @@
         12,
         13
       ],
-      "season_fppg": 20.61
+      "season_fppg": 20.58
     },
     {
       "team_id": 1,
@@ -46894,7 +47046,7 @@
         12,
         13
       ],
-      "season_fppg": 28.58
+      "season_fppg": 28.85
     },
     {
       "team_id": 1,
@@ -46915,7 +47067,7 @@
         12,
         13
       ],
-      "season_fppg": 18.33
+      "season_fppg": 17.92
     },
     {
       "team_id": 1,
@@ -47016,7 +47168,7 @@
         12,
         13
       ],
-      "season_fppg": 13.5
+      "season_fppg": 14.04
     },
     {
       "team_id": 2,
@@ -47037,7 +47189,7 @@
         12,
         13
       ],
-      "season_fppg": 42.1
+      "season_fppg": 42.32
     },
     {
       "team_id": 2,
@@ -47060,7 +47212,7 @@
         12,
         13
       ],
-      "season_fppg": 28.88
+      "season_fppg": 29.0
     },
     {
       "team_id": 2,
@@ -47102,7 +47254,7 @@
         12,
         13
       ],
-      "season_fppg": 28.91
+      "season_fppg": 29.13
     },
     {
       "team_id": 2,
@@ -47232,13 +47384,13 @@
         12,
         13
       ],
-      "season_fppg": 27.26
+      "season_fppg": 27.52
     },
     {
       "team_id": 2,
       "player_id": 4066648,
       "player": "Rui Hachimura",
-      "injury_status": "DAY_TO_DAY",
+      "injury_status": "OUT",
       "talent_fppg": 25.88460946949613,
       "form_fppg": 0.11794617990867451,
       "projected_fppg": 26.002555649404805,
@@ -47363,7 +47515,7 @@
         12,
         13
       ],
-      "season_fppg": 28.5
+      "season_fppg": 28.42
     },
     {
       "team_id": 2,
@@ -47490,7 +47642,7 @@
         12,
         13
       ],
-      "season_fppg": 34.5
+      "season_fppg": 34.88
     },
     {
       "team_id": 3,
@@ -47532,7 +47684,7 @@
         12,
         13
       ],
-      "season_fppg": 31.3
+      "season_fppg": 31.43
     },
     {
       "team_id": 3,
@@ -47634,7 +47786,7 @@
         12,
         13
       ],
-      "season_fppg": 37.77
+      "season_fppg": 38.0
     },
     {
       "team_id": 3,
@@ -47969,7 +48121,7 @@
         12,
         13
       ],
-      "season_fppg": 32.03
+      "season_fppg": 32.0
     },
     {
       "team_id": 4,
@@ -48098,7 +48250,7 @@
         12,
         13
       ],
-      "season_fppg": 27.53
+      "season_fppg": 27.5
     },
     {
       "team_id": 4,
@@ -48144,7 +48296,7 @@
         12,
         13
       ],
-      "season_fppg": 22.83
+      "season_fppg": 23.03
     },
     {
       "team_id": 4,
@@ -48212,7 +48364,7 @@
         12,
         13
       ],
-      "season_fppg": 19.85
+      "season_fppg": 20.0
     },
     {
       "team_id": 4,
@@ -48232,7 +48384,7 @@
         12,
         13
       ],
-      "season_fppg": 20.89
+      "season_fppg": 20.14
     },
     {
       "team_id": 4,
@@ -48293,7 +48445,7 @@
         12,
         13
       ],
-      "season_fppg": 23.93
+      "season_fppg": 24.26
     },
     {
       "team_id": 4,
@@ -48394,7 +48546,7 @@
         12,
         13
       ],
-      "season_fppg": 49.2
+      "season_fppg": 49.87
     },
     {
       "team_id": 5,
@@ -48528,7 +48680,7 @@
         12,
         13
       ],
-      "season_fppg": 23.78
+      "season_fppg": 23.93
     },
     {
       "team_id": 5,
@@ -48547,7 +48699,7 @@
         12,
         13
       ],
-      "season_fppg": 30.26
+      "season_fppg": 30.61
     },
     {
       "team_id": 5,
@@ -48568,7 +48720,7 @@
         12,
         13
       ],
-      "season_fppg": 35.66
+      "season_fppg": 36.31
     },
     {
       "team_id": 5,
@@ -48676,7 +48828,7 @@
         12,
         13
       ],
-      "season_fppg": 38.27
+      "season_fppg": 38.83
     },
     {
       "team_id": 5,
@@ -48716,7 +48868,7 @@
         12,
         13
       ],
-      "season_fppg": 31.07
+      "season_fppg": 31.22
     },
     {
       "team_id": 5,
@@ -48778,7 +48930,7 @@
         12,
         13
       ],
-      "season_fppg": 50.04
+      "season_fppg": 50.3
     },
     {
       "team_id": 5,
@@ -48988,7 +49140,7 @@
         12,
         13
       ],
-      "season_fppg": 31.26
+      "season_fppg": 31.22
     },
     {
       "team_id": 6,
@@ -49057,7 +49209,7 @@
         12,
         13
       ],
-      "season_fppg": 29.94
+      "season_fppg": 30.41
     },
     {
       "team_id": 6,
@@ -49188,7 +49340,7 @@
         12,
         13
       ],
-      "season_fppg": 29.45
+      "season_fppg": 29.72
     },
     {
       "team_id": 6,
@@ -49442,7 +49594,7 @@
         12,
         13
       ],
-      "season_fppg": 28.1
+      "season_fppg": 28.28
     },
     {
       "team_id": 7,
@@ -49643,7 +49795,7 @@
         12,
         13
       ],
-      "season_fppg": 16.9
+      "season_fppg": 16.77
     },
     {
       "team_id": 7,
@@ -49711,7 +49863,7 @@
         12,
         13
       ],
-      "season_fppg": 27.53
+      "season_fppg": 27.88
     },
     {
       "team_id": 8,
@@ -49776,7 +49928,7 @@
         12,
         13
       ],
-      "season_fppg": 36.17
+      "season_fppg": 36.27
     },
     {
       "team_id": 8,
@@ -49862,7 +50014,7 @@
         12,
         13
       ],
-      "season_fppg": 23.93
+      "season_fppg": 24.79
     },
     {
       "team_id": 8,
@@ -49990,7 +50142,7 @@
         12,
         13
       ],
-      "season_fppg": 25.08
+      "season_fppg": 25.81
     },
     {
       "team_id": 8,
@@ -50082,7 +50234,7 @@
         12,
         13
       ],
-      "season_fppg": 22.96
+      "season_fppg": 23.04
     },
     {
       "team_id": 8,
@@ -50208,7 +50360,7 @@
         12,
         13
       ],
-      "season_fppg": 37.27
+      "season_fppg": 37.64
     },
     {
       "team_id": 9,
@@ -50230,7 +50382,7 @@
         12,
         13
       ],
-      "season_fppg": 55.63
+      "season_fppg": 56.13
     },
     {
       "team_id": 9,
@@ -50252,7 +50404,7 @@
         12,
         13
       ],
-      "season_fppg": 40.72
+      "season_fppg": 41.25
     },
     {
       "team_id": 9,
@@ -50317,7 +50469,7 @@
         12,
         13
       ],
-      "season_fppg": 25.03
+      "season_fppg": 25.16
     },
     {
       "team_id": 9,
@@ -50512,7 +50664,7 @@
         12,
         13
       ],
-      "season_fppg": 33.3
+      "season_fppg": 33.27
     },
     {
       "team_id": 9,
@@ -50613,7 +50765,7 @@
         12,
         13
       ],
-      "season_fppg": 24.24
+      "season_fppg": 24.52
     },
     {
       "team_id": 10,
@@ -50681,7 +50833,7 @@
         12,
         13
       ],
-      "season_fppg": 35.52
+      "season_fppg": 36.31
     },
     {
       "team_id": 10,
@@ -50723,7 +50875,7 @@
         12,
         13
       ],
-      "season_fppg": 37.55
+      "season_fppg": 37.65
     },
     {
       "team_id": 10,
@@ -50873,7 +51025,7 @@
         12,
         13
       ],
-      "season_fppg": 34.38
+      "season_fppg": 34.86
     },
     {
       "team_id": 10,
@@ -50934,7 +51086,7 @@
         12,
         13
       ],
-      "season_fppg": 15.5
+      "season_fppg": 17.25
     },
     {
       "team_id": 10,
@@ -51025,16 +51177,16 @@
     "current_week_remaining_game_fraction": 0.22641509433962265,
     "baseline_weekly_fp": 1390.8,
     "probabilities": {
-      "1": 0.3742,
-      "2": 0.3674,
-      "3": 0.5513,
-      "4": 0.9281,
-      "5": 0.9252,
-      "6": 0.302,
-      "7": 0.9695,
-      "8": 0.5451,
-      "9": 0.9364,
-      "10": 0.1008
+      "1": 0.3754,
+      "2": 0.3474,
+      "3": 0.5524,
+      "4": 0.9271,
+      "5": 0.9355,
+      "6": 0.303,
+      "7": 0.9669,
+      "8": 0.5503,
+      "9": 0.9389,
+      "10": 0.1031
     },
     "assumptions": [
       "Current roster strength fixed; no future trades or injuries forecast.",
@@ -55707,6 +55859,23 @@
         "8": 0.5451,
         "9": 0.9364,
         "10": 0.1008
+      },
+      "trials": 10000
+    },
+    {
+      "captured_at_utc": "2026-12-27T23:59:21.851697+00:00",
+      "week": 6,
+      "probabilities": {
+        "1": 0.3754,
+        "2": 0.3474,
+        "3": 0.5524,
+        "4": 0.9271,
+        "5": 0.9355,
+        "6": 0.303,
+        "7": 0.9669,
+        "8": 0.5503,
+        "9": 0.9389,
+        "10": 0.1031
       },
       "trials": 10000
     }
